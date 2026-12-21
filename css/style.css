@@ -1,0 +1,348 @@
+/* =========================
+   1. GENERAL STYLES
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background-color: #f7f5fa;
+    line-height: 1.6;
+}
+
+/* =========================
+   2. NAVIGATION BAR
+========================= */
+.site-header {
+    background-color: #111;
+    padding: 20px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span,
+.page-heading span {
+    color: #a855f7;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #a855f7;
+}
+
+/* =========================
+   3. HOME AND ABOUT HERO
+========================= */
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.home-hero,
+.about-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("../assets/imageofmystore.png");
+}
+
+.hero-content {
+    max-width: 550px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.hero-content h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   4. BUTTONS
+========================= */
+.button {
+    display: inline-block;
+    border: none;
+    border-radius: 7px;
+    padding: 13px 25px;
+    background-color: #8a2be2;
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.button:hover {
+    background-color: #6415ad;
+    transform: translateY(-2px);
+}
+
+.small-button {
+    padding: 10px 18px;
+    font-size: 14px;
+}
+
+/* =========================
+   5. GENERAL CONTENT SECTIONS
+========================= */
+.section {
+    padding: 60px 7%;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin-bottom: 10px;
+    font-size: 34px;
+    color: #17121d;
+}
+
+.section-heading p {
+    color: #666;
+}
+
+/* =========================
+   6. PRODUCT CARDS
+========================= */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    padding: 18px;
+    border-radius: 12px;
+    background-color: white;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+}
+
+.product-card h3 {
+    margin: 12px 0 17px;
+    font-size: 20px;
+}
+
+/* =========================
+   7. ABOUT PAGE
+========================= */
+.about-section {
+    background-color: #f7f5fa;
+}
+
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.info-card {
+    padding: 30px;
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.info-card h2,
+.info-card h3 {
+    margin-bottom: 15px;
+    color: #241333;
+}
+
+/* =========================
+   8. CONTACT PAGE
+========================= */
+.page-heading {
+    padding: 60px 7%;
+    background: linear-gradient(120deg, #111, #302044);
+    color: white;
+    text-align: center;
+}
+
+.page-heading h1 {
+    margin-bottom: 10px;
+    font-size: 45px;
+}
+
+.page-heading p {
+    color: #ddd;
+    font-size: 18px;
+}
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 30px;
+    padding: 60px 7%;
+}
+
+.info-item {
+    margin-bottom: 25px;
+}
+
+.info-item h3 {
+    margin-bottom: 5px;
+    color: #8a2be2;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form label {
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #c69af0;
+    border-color: #8a2be2;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    margin-top: 10px;
+}
+
+.form-note {
+    margin-top: 15px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* =========================
+   9. FOOTER
+========================= */
+.site-footer {
+    padding: 22px;
+    background-color: #111;
+    color: white;
+    text-align: center;
+}
+
+/* =========================
+   10. RESPONSIVE DESIGN
+========================= */
+@media (max-width: 900px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 420px;
+        padding: 40px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .product-grid,
+    .about-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .page-heading h1 {
+        font-size: 36px;
+    }
+}
+.choose_Product select{
+    background-color: #666;
+    padding:20px;
+    font-size:20px;
+}
